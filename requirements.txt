@@ -1,0 +1,19 @@
+# Binance Futures Trading Bot Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core trading library
+ccxt>=4.0.0
+
+# Data processing
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Optional: TA-Lib for faster indicator calculations
+# Uncomment if you want to use TA-Lib (requires installation)
+# ta-lib>=0.4.28
+
+# Logging (included in Python standard library)
+# No additional installation needed
+
+# Version constraints for Python 3.9+
+python>=3.9
